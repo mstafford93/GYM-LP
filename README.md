@@ -7,7 +7,7 @@
 
 ## Overview
 
-A created GYM landing page that is responsive for different viewports. That advertises a GYM that has two different locations.
+A GYM landing page that is responsive for different viewports. That advertises a GYM that has two different locations.
 
 ## Features
 
